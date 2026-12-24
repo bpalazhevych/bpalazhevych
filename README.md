@@ -1,40 +1,33 @@
-# Hi, I'm Bohdan Palazhevych 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Bohdan Palazhevych, independent AI developer. Three lanes show two agents taking turns on one laptop, with a pause while it cools." width="100%">
+</picture>
 
-**Independent AI Developer | Alberta, Canada**
+I build automation that runs on one consumer laptop (GTX 1650, 16 GB RAM, Windows 11) and work from Alberta, Canada.
+My main project is **JARVIS**, a private system in which several AI agents share that machine, a local model answers what
+it can, and cloud models get the rest. I publish the parts that are useful on their own.
 
-Building intelligent, privacy-focused AI infrastructure designed to run on everyday consumer hardware.
+## Open source
 
-## Current Project — JARVIS
+| Project | What it does | Status |
+|---|---|---|
+| [thermal-gate](https://github.com/bpalazhevych/thermal-gate) | Reads Windows temperatures without admin rights and holds heavy jobs while the machine is hot. | alpha |
 
-JARVIS is an independent AI research and development project focused on:
+It uses only the Python standard library.
 
-- Local-first AI infrastructure
-- Multi-agent orchestration
-- Intelligent automation
-- Local and cloud model integration
-- Secure tool execution
-- Hardware-efficient AI workflows
-- MCP and Agent Skills integration
+## What I work on
 
-## Technical Focus
+- **Local-first AI:** a small model on a 4 GB GPU, and rules for when a cloud call is worth it
+- **Multi-agent orchestration:** task handover between Claude Code and Codex, with evidence for every "done"
+- **Consumer hardware:** keeping inference, rendering and tests within the thermal limits of a laptop
 
-- Python
-- AI Agent Systems
-- Large Language Models
-- Local AI Inference
-- Workflow Automation
-- Software Architecture
-- AI Security
-- Performance Optimization
+**Tools:** Python, SQLite, Windows APIs through ctypes, Ollama, FFmpeg, Claude Code, Codex CLI
 
-## Open Source
+I write most code together with AI coding agents. Each repository says so and shows what was tested and what was not.
 
-I am preparing selected reusable components of JARVIS for public release, with a focus on practical tools, transparent documentation, reproducible testing, and responsible AI development.
+## Next
 
-## My Vision
+- Collect `thermal-gate read` reports from other laptops
+- Contribute Windows sensor reports to existing monitoring tools
 
-Making advanced AI technology accessible beyond enterprise infrastructure — empowering independent developers, individuals, and small businesses.
-
----
-
-**Build locally. Think globally.**
+If `thermal-gate read` shows something odd on your laptop, please open an issue in that repository.

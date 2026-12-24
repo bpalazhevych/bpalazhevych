@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+<title id="t">Bohdan Palazhevych, independent AI developer</title>
+<desc id="d">Two agents take turns on one laptop. Work pauses while the temperature is above the limit.</desc>
+<rect width="1200" height="320" rx="14" fill="#111a18"/>
+<g font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="48" y="78" font-size="40" font-weight="650" fill="#e8efec">Bohdan Palazhevych</text>
+<text x="48" y="112" font-size="20" fill="#9cada8">Independent AI developer. Local-first infrastructure and multi-agent automation on consumer hardware.</text>
+</g>
+<g stroke="#2a3835" stroke-width="1"><path d="M190 163H1152M190 207H1152M190 283H1152"/></g>
+<g font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="16" fill="#9cada8">
+<text x="48" y="168">agent a</text><text x="48" y="212">agent b</text><text x="48" y="262">laptop °C</text></g>
+<g font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="14" fill="#111a18">
+<rect x="190" y="150" width="270" height="26" rx="5" fill="#63c2ab"/><text x="202" y="168">claim src/api.py</text>
+<rect x="486" y="194" width="204" height="26" rx="5" fill="#8fb1ec"/><text x="498" y="212">ack, claim</text>
+<rect x="856" y="194" width="180" height="26" rx="5" fill="#8fb1ec"/><text x="868" y="212">complete</text></g>
+<path d="M460 163C474 163 472 207 486 207" fill="none" stroke="#e8efec" stroke-width="2"/>
+<rect x="690" y="194" width="166" height="26" rx="5" fill="none" stroke="#f08a63" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="702" y="212" font-family="ui-monospace,'Cascadia Mono',Consolas,monospace" font-size="14" fill="#f08a63">too hot, wait</text>
+<path d="M190 278C290 274 400 270 486 266C580 262 640 246 690 238C730 232 760 240 800 256C826 266 842 269 856 270C920 266 980 264 1036 262C1080 268 1120 275 1152 277" fill="none" stroke="#9cada8" stroke-width="2.5"/>
+<path d="M190 244H1152" stroke="#f08a63" stroke-width="1" stroke-dasharray="3 5"/>
+</svg>
